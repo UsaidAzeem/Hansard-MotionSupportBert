@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+classification_progress.json
+classify_checkpoint.json
+*.pt
+*.pth
